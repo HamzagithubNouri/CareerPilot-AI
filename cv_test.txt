@@ -1,0 +1,4 @@
+Hamza Nouri - Etudiant ingenieur logiciel, ESPRIT (4eme annee). Licence en mathematiques appliquees.
+Competences : Python, FastAPI, Java, SQL, Git, Docker, NLP, LangChain, LangGraph.
+Projets : ProjectInsight AI - plateforme de suivi de projets etudiants et de revue de code automatisee.
+Projet CampConnect - application web en equipe. Langues : francais, anglais, arabe.

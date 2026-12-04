@@ -1,0 +1,142 @@
+[
+  {
+    "title": "PFE 2027 - Python / Django Backend Engineer (Neuralbey)",
+    "skills": [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "MySQL",
+      "Redis",
+      "Celery"
+    ],
+    "nice_to_have": [
+      "FastAPI",
+      "MongoDB",
+      "Kafka",
+      "Docker",
+      "Linux"
+    ],
+    "source": "https://hi-talents.com/internships/pfe-2027-python-django-backend-engineer"
+  },
+  {
+    "title": "PFE 2027 - IA générative et NLP (Welyne)",
+    "skills": [
+      "IA générative",
+      "NLP"
+    ],
+    "source": "https://www.linkedin.com/posts/welyne_welyne-pfe2027-stagepfe-activity-7516531336631943168-5Abi"
+  },
+  {
+    "title": "PFE 2027 - Améliorer un agent IA par apprentissage par renforcement (ACTEEK)",
+    "skills": [
+      "Apprentissage par renforcement",
+      "Multi-agents IA",
+      "Optimisation de décisions"
+    ],
+    "source": "https://hi-talents.com/internships/ameliorer-un-agent-ia-par-apprentissage-par-renforcement"
+  },
+  {
+    "title": "PFE 2027 - Distillation de modèle : compresser un grand LLM en un petit modèle embarqué (ACTEEK)",
+    "skills": [
+      "LLM",
+      "Distillation de modèles",
+      "Modèles embarqués",
+      "Optimisation de modèles"
+    ],
+    "source": "https://hi-talents.com/internships/distillation-de-modele-compresser-un-grand-llm-en-un-petit-modele-embarque"
+  },
+  {
+    "title": "PFE 2027 - Agent hybride adaptatif : apprendre quand agir vite et quand raisonner (ACTEEK)",
+    "skills": [
+      "Multi-agents IA",
+      "Modèles hybrides",
+      "Modèles de raisonnement",
+      "Apprentissage automatique"
+    ],
+    "source": "https://hi-talents.com/internships/agent-hybride-adaptatif-apprendre-quand-agir-vite-et-quand-raisonner"
+  },
+    {
+    "title": "PFE 2027 - Composants d'IA pour une plateforme de jeu compétitif (ATS 01-2027)",
+    "skills": ["Python", "LLM", "API REST"],
+    "nice_to_have": ["Node.js", "MongoDB", "Redis", "Socket.io", "TypeScript"],
+    "source": "https://www.ats-digital.com/jobs/stage-pfe-conception-et-developpement-de-composants-dia-pour-une-plateforme-de-jeu-competitif-01-2027/"
+  },
+  {
+    "title": "PFE 2027 - Refonte d'une application d'évaluation et de feedback (ATS 02-2027)",
+    "skills": ["Symfony", "VueJS", "PostgreSQL"],
+    "nice_to_have": ["Linux", "Bash"],
+    "source": "https://www.ats-digital.com/jobs/sujet-refonte-et-finalisation-dune-application-devaluation-et-de-feedback-02-2027/"
+  },
+  {
+    "title": "PFE 2027 - Automatisation du workflow de facturation et de maintenance applicative (ATS 03-2027)",
+    "skills": ["LLM", "TypeScript", "PostgreSQL"],
+    "nice_to_have": ["Gemini", "Langfuse", "Symfony", "PHP", "Redis"],
+    "source": "https://www.ats-digital.com/jobs/stage-pfe-automatisation-du-workflow-de-facturation-et-de-gestion-dune-tierce-maintenance-applicative-03-2027/"
+  },
+  {
+    "title": "PFE 2027 - Agent IA de support pour une plateforme de gestion de flottes pneumatiques (ATS 04-2027)",
+    "skills": ["LLM", "RAG", "LangChain", "Python"],
+    "nice_to_have": ["LlamaIndex", "AWS", "TypeScript"],
+    "source": "https://www.ats-digital.com/jobs/stage-pfe-developpement-dun-agent-ia-de-support-et-de-fonctionnalites-dune-plateforme-de-gestion-de-flottes-pneumatiques-04-2027/"
+  },
+  {
+    "title": "PFE 2027 - Assistant agentique médical et diagnostic clinique multi-modal (DTwinIP PFE-IA-02)",
+    "skills": ["Python", "PyTorch", "Hugging Face", "FastAPI"],
+    "nice_to_have": ["BioBERT", "PostgreSQL", "LoRA", "Next.js"],
+    "source": "https://www.linkedin.com/posts/dtwinip-pfe-book-ugcPost-7526644197982912512-6S-n/"
+  },
+  {
+    "title": "PFE 2027 - Copilote d'entreprise hybride avec routage intelligent (DTwinIP PFE-IA-03)",
+    "skills": ["Python", "LangChain", "vLLM", "MCP"],
+    "nice_to_have": ["TypeScript", "Redis", "Docker", "Kubernetes"],
+    "source": "https://www.linkedin.com/posts/dtwinip-pfe-book-ugcPost-7526644197982912512-6S-n/"
+  },
+  {
+    "title": "PFE 2027 - Plateforme commerciale intelligente (STEPS-PFE-01)",
+    "skills": ["Python", "LLM"],
+    "nice_to_have": ["Next.js", "HubSpot"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Ticketing et gestion des incidents (STEPS-PFE-02)",
+    "skills": ["NestJS", "Angular", "PostgreSQL", "LLM"],
+    "nice_to_have": [],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Qualité et sécurité des agents IA (STEPS-PFE-03)",
+    "skills": ["Python", "Évaluation LLM"],
+    "nice_to_have": ["GitLab CI", "Next.js"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Orchestration multi-modèles d'IA (STEPS-PFE-04)",
+    "skills": ["Python", "Docker"],
+    "nice_to_have": ["NestJS", "Next.js"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Migration assistée par IA (STEPS-PFE-05)",
+    "skills": ["Python", ".NET"],
+    "nice_to_have": ["Angular", "NestJS"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Workflows métier et agents IA (STEPS-PFE-06)",
+    "skills": ["Python", "Temporal"],
+    "nice_to_have": [".NET", "Angular"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Documentation technique automatique (STEPS-PFE-07)",
+    "skills": ["Python", "Next.js"],
+    "nice_to_have": ["NestJS", "GitLab CI"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  },
+  {
+    "title": "PFE 2027 - Diagnostic de maturité IA (STEPS-PFE-08)",
+    "skills": ["Python", "LLM"],
+    "nice_to_have": ["Next.js", "NestJS"],
+    "source": "https://steps.tn/stages-pfe-2027/"
+  }
+]
